@@ -56,3 +56,4 @@ dkms.conf
 !bin/OpenCL.dll
 !lib/*.a
 !lib/*.lib
+/.vscode
